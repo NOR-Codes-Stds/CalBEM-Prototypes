@@ -124978,7 +124978,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    17,                       !- Multiplier
+    17,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     107.9087390208,           !- Floor Area
@@ -125020,7 +125020,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     11.2421968704,            !- Floor Area
@@ -125034,7 +125034,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     9.105426950400002,        !- Floor Area
@@ -125048,7 +125048,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     11.2421968704,            !- Floor Area
@@ -125062,7 +125062,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     15.874342444800002,       !- Floor Area
@@ -125076,7 +125076,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     7.941351859200001,        !- Floor Area
@@ -125174,7 +125174,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     52.309056672,             !- Floor Area
@@ -125188,7 +125188,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     52.309056672,             !- Floor Area
@@ -125230,7 +125230,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     24.7149957312,            !- Floor Area
@@ -125258,7 +125258,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     35.3811937536,            !- Floor Area
@@ -125272,7 +125272,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     9.105426950400002,        !- Floor Area
@@ -125286,7 +125286,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     109.978618752,            !- Floor Area
@@ -125328,7 +125328,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     190.91017301760002,       !- Floor Area
@@ -125342,7 +125342,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     302.1262602624,           !- Floor Area
@@ -125356,7 +125356,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     111.21701627520002,       !- Floor Area
@@ -125370,7 +125370,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     35.3811937536,            !- Floor Area
@@ -128360,13 +128360,13 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
 EXTERIOR:LIGHTS,
     ExtLights_Motion_SchoolHigh,    !- Name
     SchoolHighExtLightingMotionCtrl,    !- Schedule Name
-    4040.622911111111,        !- Design Level
+    4470.962988888889,        !- Design Level
     AstronomicalClock,        !- Control Option
     Exterior Lighting - Motion;    !- EndUse Subcategory
 EXTERIOR:LIGHTS,
     ExtLights_NonMotion_SchoolHigh,    !- Name
     SchoolHighExtLightingNonMotionCtrl,    !- Schedule Name
-    7440.8933215,             !- Design Level
+    7097.66061425,             !- Design Level
     AstronomicalClock,        !- Control Option
     Exterior Lighting - Non-Motion;    !- EndUse Subcategory
 EXTERIOR:FUELEQUIPMENT,
@@ -131889,15 +131889,15 @@ SCHEDULE:DAY:INTERVAL,
     08:00,                    !- Time 8 {hh:mm}
     1,                        !- Value Until Time 8
     09:00,                    !- Time 9 {hh:mm}
-    1,                        !- Value Until Time 9
+    0,                        !- Value Until Time 9
     10:00,                    !- Time 10 {hh:mm}
-    1,                        !- Value Until Time 10
+    0,                        !- Value Until Time 10
     11:00,                    !- Time 11 {hh:mm}
-    1,                        !- Value Until Time 11
+    0,                        !- Value Until Time 11
     12:00,                    !- Time 12 {hh:mm}
-    1,                        !- Value Until Time 12
+    0,                        !- Value Until Time 12
     13:00,                    !- Time 13 {hh:mm}
-    1,                        !- Value Until Time 13
+    0,                        !- Value Until Time 13
     14:00,                    !- Time 14 {hh:mm}
     1,                        !- Value Until Time 14
     15:00,                    !- Time 15 {hh:mm}
@@ -133565,15 +133565,15 @@ SCHEDULE:DAY:INTERVAL,
     08:00,                    !- Time 8 {hh:mm}
     1,                        !- Value Until Time 8
     09:00,                    !- Time 9 {hh:mm}
-    1,                        !- Value Until Time 9
+    0,                        !- Value Until Time 9
     10:00,                    !- Time 10 {hh:mm}
-    1,                        !- Value Until Time 10
+    0,                        !- Value Until Time 10
     11:00,                    !- Time 11 {hh:mm}
-    1,                        !- Value Until Time 11
+    0,                        !- Value Until Time 11
     12:00,                    !- Time 12 {hh:mm}
-    1,                        !- Value Until Time 12
+    0,                        !- Value Until Time 12
     13:00,                    !- Time 13 {hh:mm}
-    1,                        !- Value Until Time 13
+    0,                        !- Value Until Time 13
     14:00,                    !- Time 14 {hh:mm}
     1,                        !- Value Until Time 14
     15:00,                    !- Time 15 {hh:mm}
@@ -133849,7 +133849,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -133901,7 +133901,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -134109,7 +134109,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -134317,7 +134317,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -140385,9 +140385,9 @@ AirTerminal:SingleDuct:VAV:Reheat,
     Campus_BaseVAVBox TrmlUnit Damper Outlet,    !- Damper Air Outlet Node Name
     Campus_BaseAirSys5 Zone Splitter Outlet Node 1,    !- Air Inlet Node Name
     autosize,                 !- Maximum Air Flow Rate {m3/s}
-    Scheduled,                !- Zone Minimum Air Flow Input Method
+    FixedFlowRate,                 !- Zone Minimum Air Flow Input Method
     0.3,                      !- Constant Minimum Air Flow Fraction
-    0,                        !- Fixed Minimum Air Flow Rate {m3/s}
+    1.33947651381581,                 !- Fixed Minimum Air Flow Rate {m3/s}
     LabTrmlUnitMinAirFracSch,    !- Minimum Air Flow Fraction Schedule Name
     Coil:Heating:Water,       !- Reheat Coil Object Type
     BaseVAVBox CoilHtg,       !- Reheat Coil Name
@@ -140405,9 +140405,9 @@ AirTerminal:SingleDuct:VAV:Reheat,
     Campus_BaseVAVBox TrmlUnit-2 Damper Outlet,    !- Damper Air Outlet Node Name
     Campus_BaseAirSys5-2 Zone Splitter Outlet Node 1,    !- Air Inlet Node Name
     autosize,                 !- Maximum Air Flow Rate {m3/s}
-    Scheduled,                !- Zone Minimum Air Flow Input Method
+    FixedFlowRate,                 !- Zone Minimum Air Flow Input Method
     0.3,                      !- Constant Minimum Air Flow Fraction
-    0,                        !- Fixed Minimum Air Flow Rate {m3/s}
+    2.47981008449894,                 !- Fixed Minimum Air Flow Rate {m3/s}
     LabTrmlUnitMinAirFracSch 60,    !- Minimum Air Flow Fraction Schedule Name
     Coil:Heating:Water,       !- Reheat Coil Object Type
     BaseVAVBox CoilHtg-2,     !- Reheat Coil Name
@@ -144693,7 +144693,7 @@ Controller:OutdoorAir,
     Campus_BaseSys5 OACtrl OA System Mixed Air Node,    !- Mixed Air Node Name
     Campus_BaseSys5 OACtrl OA System OA Node,    !- Actuator Node Name
     1.33947651381581,         !- Minimum Outdoor Air Flow Rate {m3/s}
-    1.33947651381581,         !- Maximum Outdoor Air Flow Rate {m3/s}
+    autosize,                 !- Maximum Outdoor Air Flow Rate {m3/s}
     NoEconomizer,             !- Economizer Control Type
     ModulateFlow,             !- Economizer Control Action Type
     ,                         !- Economizer Maximum Limit DryBulb Temperature {C}
@@ -144721,7 +144721,7 @@ Controller:OutdoorAir,
     Campus_BaseSys5 OACtrl-2 OA System Mixed Air Node,    !- Mixed Air Node Name
     Campus_BaseSys5 OACtrl-2 OA System OA Node,    !- Actuator Node Name
     2.47981008449894,         !- Minimum Outdoor Air Flow Rate {m3/s}
-    2.47981008449894,         !- Maximum Outdoor Air Flow Rate {m3/s}
+    autosize,                 !- Maximum Outdoor Air Flow Rate {m3/s}
     NoEconomizer,             !- Economizer Control Type
     ModulateFlow,             !- Economizer Control Action Type
     ,                         !- Economizer Maximum Limit DryBulb Temperature {C}
@@ -146411,7 +146411,7 @@ AirLoopHVAC,
     Campus_BaseAirSys5 Zone Mixer Outlet Node,    !- Demand Side Outlet Node Name
     Campus_BaseAirSys5 Demand Inlet Nodes,    !- Demand Side Inlet Node Names
     Campus_BaseAirSys5 Supply Outlet Nodes,    !- Supply Side Outlet Node Names
-    0;                        !- Design Return Air Flow Fraction of Supply Air Flow
+    1;                        !- Design Return Air Flow Fraction of Supply Air Flow
 AirLoopHVAC,
     BaseAirSys5-2,            !- Name
     BaseAirSys5-2 Controllers,    !- Controller List Name
@@ -146423,7 +146423,7 @@ AirLoopHVAC,
     Campus_BaseAirSys5-2 Zone Mixer Outlet Node,    !- Demand Side Outlet Node Name
     Campus_BaseAirSys5-2 Demand Inlet Nodes,    !- Demand Side Inlet Node Names
     Campus_BaseAirSys5-2 Supply Outlet Nodes,    !- Supply Side Outlet Node Names
-    0;                        !- Design Return Air Flow Fraction of Supply Air Flow
+    1;                        !- Design Return Air Flow Fraction of Supply Air Flow
 AirLoopHVAC,
     BaseAirSys7or3a,          !- Name
     ,                         !- Controller List Name

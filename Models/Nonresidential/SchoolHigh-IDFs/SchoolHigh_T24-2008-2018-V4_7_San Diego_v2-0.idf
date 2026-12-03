@@ -124978,7 +124978,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    17,                       !- Multiplier
+    17,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     107.9087390208,           !- Floor Area
@@ -125020,7 +125020,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     11.2421968704,            !- Floor Area
@@ -125034,7 +125034,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     9.105426950400002,        !- Floor Area
@@ -125048,7 +125048,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     11.2421968704,            !- Floor Area
@@ -125062,7 +125062,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     15.874342444800002,       !- Floor Area
@@ -125076,7 +125076,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     7.941351859200001,        !- Floor Area
@@ -125174,7 +125174,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     52.309056672,             !- Floor Area
@@ -125188,7 +125188,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     52.309056672,             !- Floor Area
@@ -125230,7 +125230,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     24.7149957312,            !- Floor Area
@@ -125258,7 +125258,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     35.3811937536,            !- Floor Area
@@ -125272,7 +125272,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     9.105426950400002,        !- Floor Area
@@ -125286,7 +125286,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     109.978618752,            !- Floor Area
@@ -125328,7 +125328,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     190.91017301760002,       !- Floor Area
@@ -125342,7 +125342,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     302.1262602624,           !- Floor Area
@@ -125356,7 +125356,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     111.21701627520002,       !- Floor Area
@@ -125370,7 +125370,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     35.3811937536,            !- Floor Area
@@ -128360,13 +128360,13 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
 EXTERIOR:LIGHTS,
     ExtLights_Motion_SchoolHigh,    !- Name
     SchoolHighExtLightingMotionCtrl,    !- Schedule Name
-    4040.622911111111,        !- Design Level
+    4470.962988888889,        !- Design Level
     AstronomicalClock,        !- Control Option
     Exterior Lighting - Motion;    !- EndUse Subcategory
 EXTERIOR:LIGHTS,
     ExtLights_NonMotion_SchoolHigh,    !- Name
     SchoolHighExtLightingNonMotionCtrl,    !- Schedule Name
-    7440.8933215,             !- Design Level
+    7097.66061425,             !- Design Level
     AstronomicalClock,        !- Control Option
     Exterior Lighting - Non-Motion;    !- EndUse Subcategory
 EXTERIOR:FUELEQUIPMENT,
@@ -131891,15 +131891,15 @@ Schedule:Day:Interval,
     08:00,                   !- Time 8 {hh:mm}
     1,                       !- Value Until Time 8
     09:00,                   !- Time 9 {hh:mm}
-    1,                       !- Value Until Time 9
+    0,                       !- Value Until Time 9
     10:00,                   !- Time 10 {hh:mm}
-    1,                       !- Value Until Time 10
+    0,                       !- Value Until Time 10
     11:00,                   !- Time 11 {hh:mm}
-    1,                       !- Value Until Time 11
+    0,                       !- Value Until Time 11
     12:00,                   !- Time 12 {hh:mm}
-    1,                       !- Value Until Time 12
+    0,                       !- Value Until Time 12
     13:00,                   !- Time 13 {hh:mm}
-    1,                       !- Value Until Time 13
+    0,                       !- Value Until Time 13
     14:00,                   !- Time 14 {hh:mm}
     1,                       !- Value Until Time 14
     15:00,                   !- Time 15 {hh:mm}
@@ -133567,15 +133567,15 @@ Schedule:Day:Interval,
     08:00,                   !- Time 8 {hh:mm}
     1,                       !- Value Until Time 8
     09:00,                   !- Time 9 {hh:mm}
-    1,                       !- Value Until Time 9
+    0,                       !- Value Until Time 9
     10:00,                   !- Time 10 {hh:mm}
-    1,                       !- Value Until Time 10
+    0,                       !- Value Until Time 10
     11:00,                   !- Time 11 {hh:mm}
-    1,                       !- Value Until Time 11
+    0,                       !- Value Until Time 11
     12:00,                   !- Time 12 {hh:mm}
-    1,                       !- Value Until Time 12
+    0,                       !- Value Until Time 12
     13:00,                   !- Time 13 {hh:mm}
-    1,                       !- Value Until Time 13
+    0,                       !- Value Until Time 13
     14:00,                   !- Time 14 {hh:mm}
     1,                       !- Value Until Time 14
     15:00,                   !- Time 15 {hh:mm}
@@ -133851,7 +133851,7 @@ Schedule:Day:Interval,
     20:00,                   !- Time 20 {hh:mm}
     1,                       !- Value Until Time 20
     21:00,                   !- Time 21 {hh:mm}
-    1,                       !- Value Until Time 21
+    0,                       !- Value Until Time 21
     22:00,                   !- Time 22 {hh:mm}
     0,                       !- Value Until Time 22
     23:00,                   !- Time 23 {hh:mm}
@@ -133903,7 +133903,7 @@ Schedule:Day:Interval,
     20:00,                   !- Time 20 {hh:mm}
     1,                       !- Value Until Time 20
     21:00,                   !- Time 21 {hh:mm}
-    1,                       !- Value Until Time 21
+    0,                       !- Value Until Time 21
     22:00,                   !- Time 22 {hh:mm}
     0,                       !- Value Until Time 22
     23:00,                   !- Time 23 {hh:mm}
@@ -134111,7 +134111,7 @@ Schedule:Day:Interval,
     20:00,                   !- Time 20 {hh:mm}
     1,                       !- Value Until Time 20
     21:00,                   !- Time 21 {hh:mm}
-    1,                       !- Value Until Time 21
+    0,                       !- Value Until Time 21
     22:00,                   !- Time 22 {hh:mm}
     0,                       !- Value Until Time 22
     23:00,                   !- Time 23 {hh:mm}
@@ -134319,7 +134319,7 @@ Schedule:Day:Interval,
     20:00,                   !- Time 20 {hh:mm}
     1,                       !- Value Until Time 20
     21:00,                   !- Time 21 {hh:mm}
-    1,                       !- Value Until Time 21
+    0,                       !- Value Until Time 21
     22:00,                   !- Time 22 {hh:mm}
     0,                       !- Value Until Time 22
     23:00,                   !- Time 23 {hh:mm}
@@ -137553,7 +137553,7 @@ Sizing:Zone,
     0,                       !- Cooling Minimum Air Flow per Zone Floor Area {m3/s-m2}
     0,                       !- Cooling Minimum Air Flow {m3/s}
     0,                       !- Cooling Minimum Air Flow Fraction
-    DesignDayWithLimit,      !- Heating Design Air Flow Method
+    DesignDay,               !- Heating Design Air Flow Method
     0,                       !- Heating Design Air Flow Rate {m3/s}
     0,                       !- Heating Maximum Air Flow per Zone Floor Area {m3/s-m2}
     0,                       !- Heating Maximum Air Flow {m3/s}
@@ -137763,7 +137763,7 @@ Sizing:Zone,
     0,                       !- Cooling Minimum Air Flow per Zone Floor Area {m3/s-m2}
     0,                       !- Cooling Minimum Air Flow {m3/s}
     0,                       !- Cooling Minimum Air Flow Fraction
-    DesignDayWithLimit,      !- Heating Design Air Flow Method
+    DesignDay,               !- Heating Design Air Flow Method
     0,                       !- Heating Design Air Flow Rate {m3/s}
     0,                       !- Heating Maximum Air Flow per Zone Floor Area {m3/s-m2}
     0,                       !- Heating Maximum Air Flow {m3/s}
@@ -140404,9 +140404,9 @@ AirTerminal:SingleDuct:VAV:Reheat,
     Campus_BaseVAVBox TrmlUnit Damper Outlet,  !- Damper Air Outlet Node Name
     Campus_BaseAirSys5 Zone Splitter Outlet Node 1,  !- Air Inlet Node Name
     autosize,                !- Maximum Air Flow Rate {m3/s}
-    Scheduled,               !- Zone Minimum Air Flow Input Method
+    FixedFlowRate,                 !- Zone Minimum Air Flow Input Method
     0.3,                     !- Constant Minimum Air Flow Fraction
-    0,                       !- Fixed Minimum Air Flow Rate {m3/s}
+    1.93965,                 !- Fixed Minimum Air Flow Rate {m3/s}
     LabTrmlUnitMinAirFracSch,!- Minimum Air Flow Fraction Schedule Name
     Coil:Heating:Water,      !- Reheat Coil Object Type
     BaseVAVBox CoilHtg,      !- Reheat Coil Name
@@ -140424,9 +140424,9 @@ AirTerminal:SingleDuct:VAV:Reheat,
     Campus_BaseVAVBox TrmlUnit-2 Damper Outlet,  !- Damper Air Outlet Node Name
     Campus_BaseAirSys5-2 Zone Splitter Outlet Node 1,  !- Air Inlet Node Name
     autosize,                !- Maximum Air Flow Rate {m3/s}
-    Scheduled,               !- Zone Minimum Air Flow Input Method
+    FixedFlowRate,                 !- Zone Minimum Air Flow Input Method
     0.3,                     !- Constant Minimum Air Flow Fraction
-    0,                       !- Fixed Minimum Air Flow Rate {m3/s}
+    3.06960,                 !- Fixed Minimum Air Flow Rate {m3/s}
     LabTrmlUnitMinAirFracSch 60,  !- Minimum Air Flow Fraction Schedule Name
     Coil:Heating:Water,      !- Reheat Coil Object Type
     BaseVAVBox CoilHtg-2,    !- Reheat Coil Name
@@ -144489,10 +144489,10 @@ HeatExchanger:AirToAir:SensibleAndLatent,
     BaseSys14 HtRcvry,       !- Name
     Always On Discrete,      !- Availability Schedule Name
     0.969729289440768,       !- Nominal Supply Air Flow Rate {m3/s}
-    0,                       !- Sensible Effectiveness at 100% Heating Air Flow {dimensionless}
-    0,                       !- Latent Effectiveness at 100% Heating Air Flow {dimensionless}
-    0,                       !- Sensible Effectiveness at 100% Cooling Air Flow {dimensionless}
-    0,                       !- Latent Effectiveness at 100% Cooling Air Flow {dimensionless}
+    0.45,                    !- Sensible Effectiveness at 100% Heating Air Flow {dimensionless}
+    0.45,                    !- Latent Effectiveness at 100% Heating Air Flow {dimensionless}
+    0.45,                    !- Sensible Effectiveness at 100% Cooling Air Flow {dimensionless}
+    0.45,                    !- Latent Effectiveness at 100% Cooling Air Flow {dimensionless}
     Campus_Classrm Lab_Flr 1_Lab Zns 2_Zn BaseExhFan Heat Recovery OA Stream Outlet Node,  !- Supply Air Inlet Node Name
     Campus_BaseSys14 HtRcvry OA Stream Outlet Node,  !- Supply Air Outlet Node Name
     Campus_BaseSys5 OACtrl OA System Relief Stream Outlet Node,  !- Exhaust Air Inlet Node Name
@@ -144537,10 +144537,10 @@ HeatExchanger:AirToAir:SensibleAndLatent,
     BaseSys14 HtRcvry-2,     !- Name
     Always On Discrete,      !- Availability Schedule Name
     1.5346550984256,         !- Nominal Supply Air Flow Rate {m3/s}
-    0,                       !- Sensible Effectiveness at 100% Heating Air Flow {dimensionless}
-    0,                       !- Latent Effectiveness at 100% Heating Air Flow {dimensionless}
-    0,                       !- Sensible Effectiveness at 100% Cooling Air Flow {dimensionless}
-    0,                       !- Latent Effectiveness at 100% Cooling Air Flow {dimensionless}
+    0.45,                    !- Sensible Effectiveness at 100% Heating Air Flow {dimensionless}
+    0.45,                    !- Latent Effectiveness at 100% Heating Air Flow {dimensionless}
+    0.45,                    !- Sensible Effectiveness at 100% Cooling Air Flow {dimensionless}
+    0.45,                    !- Latent Effectiveness at 100% Cooling Air Flow {dimensionless}
     Campus_Classrm Lab_Flr 2_Lab Zns 3_Zn BaseExhFan Heat Recovery OA Stream Outlet Node,  !- Supply Air Inlet Node Name
     Campus_BaseSys14 HtRcvry-2 OA Stream Outlet Node,  !- Supply Air Outlet Node Name
     Campus_BaseSys5 OACtrl-2 OA System Relief Stream Outlet Node,  !- Exhaust Air Inlet Node Name
@@ -144633,7 +144633,7 @@ Controller:OutdoorAir,
     ,                        !- Humidistat Control Zone Name
     ,                        !- High Humidity Outdoor Air Flow Ratio
     Yes,                     !- Control High Indoor Humidity Based on Outdoor Humidity Ratio
-    BypassWhenWithinEconomizerLimits,  !- Heat Recovery Bypass Control Type
+    BypassWhenOAFlowGreaterThanMinimum,  !- Heat Recovery Bypass Control Type
     InterlockedWithMechanicalCooling;  !- Economizer Operation Staging
 Controller:OutdoorAir,
     BaseSys5 OACtrl-2,       !- Name
@@ -144661,7 +144661,7 @@ Controller:OutdoorAir,
     ,                        !- Humidistat Control Zone Name
     ,                        !- High Humidity Outdoor Air Flow Ratio
     Yes,                     !- Control High Indoor Humidity Based on Outdoor Humidity Ratio
-    BypassWhenWithinEconomizerLimits,  !- Heat Recovery Bypass Control Type
+    BypassWhenOAFlowGreaterThanMinimum,  !- Heat Recovery Bypass Control Type
     InterlockedWithMechanicalCooling;  !- Economizer Operation Staging
 Controller:OutdoorAir,
     BaseSys7or3a OACtrl,     !- Name
@@ -146335,7 +146335,7 @@ AirLoopHVAC,
     Campus_BaseAirSys5 Zone Mixer Outlet Node,  !- Demand Side Outlet Node Name
     Campus_BaseAirSys5 Demand Inlet Nodes,  !- Demand Side Inlet Node Names
     Campus_BaseAirSys5 Supply Outlet Nodes,  !- Supply Side Outlet Node Names
-    0;                       !- Design Return Air Flow Fraction of Supply Air Flow
+    1;                       !- Design Return Air Flow Fraction of Supply Air Flow
 AirLoopHVAC,
     BaseAirSys5-2,           !- Name
     BaseAirSys5-2 Controllers,  !- Controller List Name
@@ -146347,7 +146347,7 @@ AirLoopHVAC,
     Campus_BaseAirSys5-2 Zone Mixer Outlet Node,  !- Demand Side Outlet Node Name
     Campus_BaseAirSys5-2 Demand Inlet Nodes,  !- Demand Side Inlet Node Names
     Campus_BaseAirSys5-2 Supply Outlet Nodes,  !- Supply Side Outlet Node Names
-    0;                       !- Design Return Air Flow Fraction of Supply Air Flow
+    1;                       !- Design Return Air Flow Fraction of Supply Air Flow
 AirLoopHVAC,
     BaseAirSys7or3a,         !- Name
     ,                        !- Controller List Name
@@ -149917,9 +149917,9 @@ Pump:VariableSpeed,
     Base HW Pump,            !- Name
     Campus_BaseHWSystem Supply Splitter Outlet Node 1,  !- Inlet Node Name
     Campus_Base HW Pump Outlet Node,  !- Outlet Node Name
-    0.0006075239,            !- Design Maximum Flow Rate {m3/s}
+    autosize,                !- Design Maximum Flow Rate {m3/s}
     180527.0927186,          !- Design Pump Head {Pa}
-    182.96,                  !- Design Power Consumption {W}
+    autosize,                !- Design Power Consumption {W}
     0.855,                   !- Motor Efficiency
     0,                       !- Fraction of Motor Inefficiencies to Fluid Stream
     0.0273,                  !- Coefficient 1 of the Part Load Performance Curve
@@ -149948,9 +149948,9 @@ Pump:VariableSpeed,
     Base HW Pump-2,          !- Name
     Campus_BaseHWSystem Supply Splitter Outlet Node 2,  !- Inlet Node Name
     Campus_Base HW Pump-2 Outlet Node,  !- Outlet Node Name
-    0.0006075239,            !- Design Maximum Flow Rate {m3/s}
+    autosize,                !- Design Maximum Flow Rate {m3/s}
     180527.0927186,          !- Design Pump Head {Pa}
-    182.96,                  !- Design Power Consumption {W}
+    autosize,                !- Design Power Consumption {W}
     0.855,                   !- Motor Efficiency
     0,                       !- Fraction of Motor Inefficiencies to Fluid Stream
     0.0273,                  !- Coefficient 1 of the Part Load Performance Curve
@@ -149979,11 +149979,11 @@ Pump:VariableSpeed,
 Boiler:HotWater,
     Base Blr,                !- Name
     NaturalGas,              !- Fuel Type
-    35289.859843718,         !- Nominal Capacity {W}
+    autosize,                !- Nominal Capacity {W}
     0.8225,                  !- Nominal Thermal Efficiency
     LeavingBoiler,           !- Efficiency Curve Temperature Evaluation Variable
     BlrHWBlrFIRRatio_fQRatioSI,  !- Normalized Boiler Efficiency Curve Name
-    0.0006078636,            !- Design Water Flow Rate {m3/s}
+    autosize,                !- Design Water Flow Rate {m3/s}
     0,                       !- Minimum Part Load Ratio
     1,                       !- Maximum Part Load Ratio
     1,                       !- Optimum Part Load Ratio
@@ -149992,17 +149992,17 @@ Boiler:HotWater,
     99,                      !- Water Outlet Upper Temperature Limit {C}
     LeavingSetpointModulated,!- Boiler Flow Mode
     10.5304831578932,        !- On Cycle Parasitic Electric Load {W}
-    1,                       !- Sizing Factor
+    0.5,                     !- Sizing Factor
     General,                 !- End-Use Subcategory
     0;                       !- Off Cycle Parasitic Fuel Load {W}
 Boiler:HotWater,
     Base Blr-2,              !- Name
     NaturalGas,              !- Fuel Type
-    35289.859843718,         !- Nominal Capacity {W}
+    autosize,                !- Nominal Capacity {W}
     0.8225,                  !- Nominal Thermal Efficiency
     LeavingBoiler,           !- Efficiency Curve Temperature Evaluation Variable
     BlrHWBlrFIRRatio_fQRatioSI,  !- Normalized Boiler Efficiency Curve Name
-    0.0006078636,            !- Design Water Flow Rate {m3/s}
+    autosize,                !- Design Water Flow Rate {m3/s}
     0,                       !- Minimum Part Load Ratio
     1,                       !- Maximum Part Load Ratio
     1,                       !- Optimum Part Load Ratio
@@ -150011,7 +150011,7 @@ Boiler:HotWater,
     99,                      !- Water Outlet Upper Temperature Limit {C}
     LeavingSetpointModulated,!- Boiler Flow Mode
     10.5304831578932,        !- On Cycle Parasitic Electric Load {W}
-    1,                       !- Sizing Factor
+    0.5,                     !- Sizing Factor
     General,                 !- End-Use Subcategory
     0;                       !- Off Cycle Parasitic Fuel Load {W}
 !-   ===========  ALL OBJECTS IN CLASS: PLANTLOOP ===========
@@ -150023,7 +150023,7 @@ PlantLoop,
     Campus_BaseHWSystem Supply Mixer Outlet Node,  !- Loop Temperature Setpoint Node Name
     100,                     !- Maximum Loop Temperature {C}
     0,                       !- Minimum Loop Temperature {C}
-    0.001215048,             !- Maximum Loop Flow Rate {m3/s}
+    Autosize,                !- Maximum Loop Flow Rate {m3/s}
     0,                       !- Minimum Loop Flow Rate {m3/s}
     Autocalculate,           !- Plant Loop Volume {m3}
     Campus_BaseHWSystem Supply Inlet Node,  !- Plant Side Inlet Node Name

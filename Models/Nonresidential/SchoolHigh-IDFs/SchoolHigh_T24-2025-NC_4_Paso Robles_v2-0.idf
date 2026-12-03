@@ -124982,7 +124982,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    17,                       !- Multiplier
+    17,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     107.9087390208,           !- Floor Area
@@ -125024,7 +125024,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     11.2421968704,            !- Floor Area
@@ -125038,7 +125038,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     9.105426950400002,        !- Floor Area
@@ -125052,7 +125052,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     11.2421968704,            !- Floor Area
@@ -125066,7 +125066,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     15.874342444800002,       !- Floor Area
@@ -125080,7 +125080,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     7.941351859200001,        !- Floor Area
@@ -125178,7 +125178,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     52.309056672,             !- Floor Area
@@ -125192,7 +125192,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     52.309056672,             !- Floor Area
@@ -125234,7 +125234,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     24.7149957312,            !- Floor Area
@@ -125262,7 +125262,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     35.3811937536,            !- Floor Area
@@ -125276,7 +125276,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     9.105426950400002,        !- Floor Area
@@ -125290,7 +125290,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    4,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     109.978618752,            !- Floor Area
@@ -125332,7 +125332,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     190.91017301760002,       !- Floor Area
@@ -125346,7 +125346,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    2,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     302.1262602624,           !- Floor Area
@@ -125360,7 +125360,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     111.21701627520002,       !- Floor Area
@@ -125374,7 +125374,7 @@ ZONE,
     0,                        !- Y Origin
     0,                        !- Z Origin
     1,                        !- Type
-    1,                        !- Multiplier
+    5,                        !- Multiplier
     autocalculate,            !- Ceiling Height
     autocalculate,            !- Volume
     35.3811937536,            !- Floor Area
@@ -128364,13 +128364,13 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
 EXTERIOR:LIGHTS,
     ExtLights_Motion_SchoolHigh,    !- Name
     SchoolHighExtLightingMotionCtrl,    !- Schedule Name
-    4040.622911111111,        !- Design Level
+    4470.962988888889,        !- Design Level
     AstronomicalClock,        !- Control Option
     Exterior Lighting - Motion;    !- EndUse Subcategory
 EXTERIOR:LIGHTS,
     ExtLights_NonMotion_SchoolHigh,    !- Name
     SchoolHighExtLightingNonMotionCtrl,    !- Schedule Name
-    7440.8933215,             !- Design Level
+    7097.66061425,             !- Design Level
     AstronomicalClock,        !- Control Option
     Exterior Lighting - Non-Motion;    !- EndUse Subcategory
 EXTERIOR:FUELEQUIPMENT,
@@ -132510,15 +132510,15 @@ SCHEDULE:DAY:INTERVAL,
     08:00,                    !- Time 8 {hh:mm}
     1,                        !- Value Until Time 8
     09:00,                    !- Time 9 {hh:mm}
-    1,                        !- Value Until Time 9
+    0,                        !- Value Until Time 9
     10:00,                    !- Time 10 {hh:mm}
-    1,                        !- Value Until Time 10
+    0,                        !- Value Until Time 10
     11:00,                    !- Time 11 {hh:mm}
-    1,                        !- Value Until Time 11
+    0,                        !- Value Until Time 11
     12:00,                    !- Time 12 {hh:mm}
-    1,                        !- Value Until Time 12
+    0,                        !- Value Until Time 12
     13:00,                    !- Time 13 {hh:mm}
-    1,                        !- Value Until Time 13
+    0,                        !- Value Until Time 13
     14:00,                    !- Time 14 {hh:mm}
     1,                        !- Value Until Time 14
     15:00,                    !- Time 15 {hh:mm}
@@ -134186,15 +134186,15 @@ SCHEDULE:DAY:INTERVAL,
     08:00,                    !- Time 8 {hh:mm}
     1,                        !- Value Until Time 8
     09:00,                    !- Time 9 {hh:mm}
-    1,                        !- Value Until Time 9
+    0,                        !- Value Until Time 9
     10:00,                    !- Time 10 {hh:mm}
-    1,                        !- Value Until Time 10
+    0,                        !- Value Until Time 10
     11:00,                    !- Time 11 {hh:mm}
-    1,                        !- Value Until Time 11
+    0,                        !- Value Until Time 11
     12:00,                    !- Time 12 {hh:mm}
-    1,                        !- Value Until Time 12
+    0,                        !- Value Until Time 12
     13:00,                    !- Time 13 {hh:mm}
-    1,                        !- Value Until Time 13
+    0,                        !- Value Until Time 13
     14:00,                    !- Time 14 {hh:mm}
     1,                        !- Value Until Time 14
     15:00,                    !- Time 15 {hh:mm}
@@ -134470,7 +134470,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -134522,7 +134522,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -134730,7 +134730,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -134938,7 +134938,7 @@ SCHEDULE:DAY:INTERVAL,
     20:00,                    !- Time 20 {hh:mm}
     1,                        !- Value Until Time 20
     21:00,                    !- Time 21 {hh:mm}
-    1,                        !- Value Until Time 21
+    0,                        !- Value Until Time 21
     22:00,                    !- Time 22 {hh:mm}
     0,                        !- Value Until Time 22
     23:00,                    !- Time 23 {hh:mm}
@@ -141006,9 +141006,9 @@ AirTerminal:SingleDuct:VAV:Reheat,
     Campus_BaseVAVBox TrmlUnit Damper Outlet,    !- Damper Air Outlet Node Name
     Campus_BaseAirSys5 Zone Splitter Outlet Node 1,    !- Air Inlet Node Name
     autosize,                 !- Maximum Air Flow Rate {m3/s}
-    Scheduled,                !- Zone Minimum Air Flow Input Method
+    FixedFlowRate,                 !- Zone Minimum Air Flow Input Method
     0.3,                      !- Constant Minimum Air Flow Fraction
-    0,                        !- Fixed Minimum Air Flow Rate {m3/s}
+    1.33947651381581,                 !- Fixed Minimum Air Flow Rate {m3/s}
     LabTrmlUnitMinAirFracSch,    !- Minimum Air Flow Fraction Schedule Name
     Coil:Heating:Water,       !- Reheat Coil Object Type
     BaseVAVBox CoilHtg,       !- Reheat Coil Name
@@ -141026,9 +141026,9 @@ AirTerminal:SingleDuct:VAV:Reheat,
     Campus_BaseVAVBox TrmlUnit-2 Damper Outlet,    !- Damper Air Outlet Node Name
     Campus_BaseAirSys5-2 Zone Splitter Outlet Node 1,    !- Air Inlet Node Name
     autosize,                 !- Maximum Air Flow Rate {m3/s}
-    Scheduled,                !- Zone Minimum Air Flow Input Method
+    FixedFlowRate,                 !- Zone Minimum Air Flow Input Method
     0.3,                      !- Constant Minimum Air Flow Fraction
-    0,                        !- Fixed Minimum Air Flow Rate {m3/s}
+    2.47981008449894,                 !- Fixed Minimum Air Flow Rate {m3/s}
     LabTrmlUnitMinAirFracSch 60,    !- Minimum Air Flow Fraction Schedule Name
     Coil:Heating:Water,       !- Reheat Coil Object Type
     BaseVAVBox CoilHtg-2,     !- Reheat Coil Name
@@ -142016,7 +142016,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142027,7 +142027,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142038,7 +142038,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142049,7 +142049,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.865,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142060,7 +142060,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142071,7 +142071,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.865,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142082,7 +142082,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142093,7 +142093,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142104,7 +142104,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142115,7 +142115,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142126,7 +142126,7 @@ Fan:ConstantVolume,
     autosize,                 !- Maximum Flow Rate {m3/s}
     0.855,                    !- Motor Efficiency
     1,                        !- Motor In Airstream Fraction
-    Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:ConstantVolume,
@@ -142398,7 +142398,7 @@ Fan:VariableVolume,
     -0.087069,                !- Fan Power Coefficient 3
     1.03092,                  !- Fan Power Coefficient 4
     0,                        !- Fan Power Coefficient 5
-    Campus_BaseSys13 CoilHtg Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys13 SupFan Outlet Node,    !- Air Outlet Node Name
     Interior Fans;            !- EndUse Subcategory
 Fan:VariableVolume,
@@ -144404,150 +144404,378 @@ Coil:Heating:Electric,
     Gymnasium_BaseSys7or3b CoilHtg-4 Outlet Node,    !- Air Inlet Node Name
     Gymnasium_BaseSys7or3b SuppCoilHtg-4 Outlet Node,    !- Air Outlet Node Name
     Gymnasium_BaseSys7or3b SuppCoilHtg-4 Outlet Node;    !- Temperature Setpoint Node Name
-Coil:Heating:Fuel,
-    BaseSys13 CoilHtg,        !- Name
+Coil:Heating:DX:SingleSpeed,
+    BaseSys13 CoilHtg,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys13 CoilClg Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys13 CoilHtg Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys13 CoilHtg Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
-    BaseSys7or3a CoilHtg,     !- Name
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
+    BaseSys7or3a CoilHtg,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-10,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-10 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-11,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-11 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-2,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-2 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-3,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-3 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-4,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-4 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-5,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-5 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-6,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-6 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-7,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-7 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-8,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-8 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
-Coil:Heating:Fuel,
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
+Coil:Heating:DX:SingleSpeed,
     BaseSys7or3a CoilHtg-9,    !- Name
     Always On Discrete,       !- Availability Schedule Name
-    NaturalGas,               !- Fuel Type
-    0.815459,                 !- Burner Efficiency
-    autosize,                 !- Nominal Capacity {W}
+    autosize,                 !- Gross Rated Heating Capacity {W}
+    3.52162276376955,         !- Gross Rated Heating COP {W/W}
+    autosize,                 !- Rated Air Flow Rate {m3/s}
+    773.3,                    !- 2017 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
+    934.4,                    !- 2023 Rated Supply Fan Power Per Volume Flow Rate {W/(m3/s)}
     Campus_BaseSys7or3a CoilClg-9 Outlet Node,    !- Air Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Air Outlet Node Name
-    Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Temperature Setpoint Node Name
-    0,                        !- On Cycle Parasitic Electric Load {W}
-    CoilHtgFurnFIRRatio_fQRatio,    !- Part Load Fraction Correlation Curve Name
-    0;                        !- Off Cycle Parasitic Fuel Load {W}
+    CoilHtgHPQRatio_fToadbSI,    !- Heating Capacity Function of Temperature Curve Name
+    CoilHtgHPQRatio_fCFMRatio,    !- Heating Capacity Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fToadbSI,    !- Energy Input Ratio Function of Temperature Curve Name
+    CoilHtgHPEIRRatio_fCFMRatio,    !- Energy Input Ratio Function of Flow Fraction Curve Name
+    CoilHtgHPEIRRatio_fQFrac,    !- Part Load Fraction Correlation Curve Name
+    BaseSys7or3b CoilHtg Defrost Curve,    !- Defrost Energy Input Ratio Function of Temperature Curve Name
+    -8.33333333333331,        !- Minimum Outdoor DryBulb Temperature for Compressor Operation {C}
+    ,                         !- Outdoor DryBulb Temperature to Turn On Compressor {C}
+    4.44444444444446,         !- Maximum Outdoor DryBulb Temperature for Defrost Operation {C}
+    31.0778424232028,         !- Crankcase Heater Capacity {W}
+    ,                         !- Crankcase Heater Capacity Function of Temperature Curve Name
+    10.0000000000001,         !- Maximum Outdoor DryBulb Temperature for Crankcase Heater Operation {C}
+    ReverseCycle,             !- Defrost Strategy
+    Timed,                    !- Defrost Control
+    0.058333,                 !- Defrost Time Period Fraction
+    2000,                     !- Resistive Defrost Heater Capacity {W}
+    ,                         !- Region number for calculating HSPF
+    ,                         !- Evaporator Air Inlet Node Name
+    ,                         !- Zone Name for Evaporator Placement
+    autosize,                 !- Secondary Coil Air Flow Rate {m3/s}
+    ;                         !- Secondary Coil Fan Flow Scaling Factor {m3/s}
 Coil:Heating:DX:SingleSpeed,
     Campus_BaseSys7or3b CoilHtg,    !- Name
     Always On Discrete,       !- Availability Schedule Name
@@ -146043,7 +146271,7 @@ Controller:OutdoorAir,
     Campus_BaseSys5 OACtrl OA System Mixed Air Node,    !- Mixed Air Node Name
     Campus_BaseSys5 OACtrl OA System OA Node,    !- Actuator Node Name
     1.33947651381581,         !- Minimum Outdoor Air Flow Rate {m3/s}
-    1.33947651381581,         !- Maximum Outdoor Air Flow Rate {m3/s}
+    autosize,                 !- Maximum Outdoor Air Flow Rate {m3/s}
     NoEconomizer,             !- Economizer Control Type
     ModulateFlow,             !- Economizer Control Action Type
     ,                         !- Economizer Maximum Limit DryBulb Temperature {C}
@@ -146071,7 +146299,7 @@ Controller:OutdoorAir,
     Campus_BaseSys5 OACtrl-2 OA System Mixed Air Node,    !- Mixed Air Node Name
     Campus_BaseSys5 OACtrl-2 OA System OA Node,    !- Actuator Node Name
     2.47981008449894,         !- Minimum Outdoor Air Flow Rate {m3/s}
-    2.47981008449894,         !- Maximum Outdoor Air Flow Rate {m3/s}
+    autosize,                 !- Maximum Outdoor Air Flow Rate {m3/s}
     NoEconomizer,             !- Economizer Control Type
     ModulateFlow,             !- Economizer Control Action Type
     ,                         !- Economizer Maximum Limit DryBulb Temperature {C}
@@ -147761,7 +147989,7 @@ AirLoopHVAC,
     Campus_BaseAirSys5 Zone Mixer Outlet Node,    !- Demand Side Outlet Node Name
     Campus_BaseAirSys5 Demand Inlet Nodes,    !- Demand Side Inlet Node Names
     Campus_BaseAirSys5 Supply Outlet Nodes,    !- Supply Side Outlet Node Names
-    0;                        !- Design Return Air Flow Fraction of Supply Air Flow
+    1;                        !- Design Return Air Flow Fraction of Supply Air Flow
 AirLoopHVAC,
     BaseAirSys5-2,            !- Name
     BaseAirSys5-2 Controllers,    !- Controller List Name
@@ -147773,7 +148001,7 @@ AirLoopHVAC,
     Campus_BaseAirSys5-2 Zone Mixer Outlet Node,    !- Demand Side Outlet Node Name
     Campus_BaseAirSys5-2 Demand Inlet Nodes,    !- Demand Side Inlet Node Names
     Campus_BaseAirSys5-2 Supply Outlet Nodes,    !- Supply Side Outlet Node Names
-    0;                        !- Design Return Air Flow Fraction of Supply Air Flow
+    1;                        !- Design Return Air Flow Fraction of Supply Air Flow
 AirLoopHVAC,
     BaseAirSys7or3a,          !- Name
     ,                         !- Controller List Name
@@ -149605,14 +149833,18 @@ Branch,
     BaseSys13 CoilClg CoilSystem,    !- Component 2 Name
     Campus_BaseSys13 OACtrl OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys13 CoilClg Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys13 CoilHtg,        !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys13 CoilHtg CoilSystem,    !- Component 3 Name
     Campus_BaseSys13 CoilClg Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys13 CoilHtg Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:VariableVolume,       !- Component 4 Object Type
-    BaseSys13 SupFan,         !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys13 SuppCoilHtg,    !- Component 4 Name
     Campus_BaseSys13 CoilHtg Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys13 SupFan Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:VariableVolume,       !- Component 5 Object Type
+    BaseSys13 SupFan,    !- Component 5 Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys13 SupFan Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys5 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149662,14 +149894,18 @@ Branch,
     BaseSys7or3a CoilClg CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg,     !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan,      !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-10 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149681,14 +149917,18 @@ Branch,
     BaseSys7or3a CoilClg-10 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-10 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-10 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-10,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-10 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-10 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-10,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-10,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-10 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-10,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-10 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-11 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149700,14 +149940,18 @@ Branch,
     BaseSys7or3a CoilClg-11 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-11 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-11 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-11,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-11 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-11 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-11,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-11,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-11 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-11,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-11 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-2 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149719,14 +149963,18 @@ Branch,
     BaseSys7or3a CoilClg-2 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-2 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-2 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-2,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-2 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-2 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-2,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-2,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-2 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-2,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-2 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-3 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149738,14 +149986,18 @@ Branch,
     BaseSys7or3a CoilClg-3 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-3 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-3 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-3,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-3 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-3 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-3,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-3,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-3 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-3,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-3 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-4 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149757,14 +150009,18 @@ Branch,
     BaseSys7or3a CoilClg-4 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-4 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-4 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-4,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-4 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-4 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-4,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-4,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-4 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-4,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-4 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-5 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149776,14 +150032,18 @@ Branch,
     BaseSys7or3a CoilClg-5 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-5 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-5 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-5,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-5 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-5 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-5,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-5,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-5 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-5,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-5 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-6 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149795,14 +150055,18 @@ Branch,
     BaseSys7or3a CoilClg-6 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-6 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-6 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-6,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-6 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-6 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-6,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-6,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-6 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-6,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-6 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-7 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149814,14 +150078,18 @@ Branch,
     BaseSys7or3a CoilClg-7 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-7 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-7 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-7,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-7 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-7 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-7,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-7,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-7 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-7,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-7 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-8 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149833,14 +150101,18 @@ Branch,
     BaseSys7or3a CoilClg-8 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-8 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-8 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-8,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-8 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-8 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-8,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-8,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-8 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-8,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-8 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     BaseAirSys7or3a-9 Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -149852,14 +150124,18 @@ Branch,
     BaseSys7or3a CoilClg-9 CoilSystem,    !- Component 2 Name
     Campus_BaseSys7or3a OACtrl-9 OA System Mixed Air Node,    !- Component 2 Inlet Node Name
     Campus_BaseSys7or3a CoilClg-9 Outlet Node,    !- Component 2 Outlet Node Name
-    Coil:Heating:Fuel,        !- Component 3 Object Type
-    BaseSys7or3a CoilHtg-9,    !- Component 3 Name
+    CoilSystem:Heating:DX,    !- Component 3 Object Type
+    BaseSys7or3a CoilHtg-9 CoilSystem,    !- Component 3 Name
     Campus_BaseSys7or3a CoilClg-9 Outlet Node,    !- Component 3 Inlet Node Name
     Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Component 3 Outlet Node Name
-    Fan:ConstantVolume,       !- Component 4 Object Type
-    BaseSys7or3a SupFan-9,    !- Component 4 Name
+    Coil:Heating:Electric,    !- Component 4 Object Type
+    BaseSys7or3a SuppCoilHtg-9,    !- Component 4 Name
     Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Component 4 Inlet Node Name
-    Campus_BaseSys7or3a SupFan-9 Outlet Node;    !- Component 4 Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Component 4 Outlet Node Name
+    Fan:ConstantVolume,       !- Component 5 Object Type
+    BaseSys7or3a SupFan-9,    !- Component 5 Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Component 5 Inlet Node Name
+    Campus_BaseSys7or3a SupFan-9 Outlet Node;    !- Component 5 Outlet Node Name
 Branch,
     Campus_BaseAirSys7or3b Main Branch,    !- Name
     ,                         !- Pressure Drop Curve Name
@@ -152964,21 +153240,21 @@ SetpointManager:MixedAir,
     BaseSys13 OACtrl OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys13 SupFan Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys13 CoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys13 SupFan Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys13 OACtrl OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys13 CoilClg Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys13 SupFan Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys13 CoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys13 SupFan Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys13 CoilClg Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys13 CoilHtg Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys13 SupFan Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys13 CoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys13 SupFan Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys13 CoilHtg Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
@@ -153055,231 +153331,231 @@ SetpointManager:MixedAir,
     BaseSys7or3a OACtrl OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-10 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-10 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-10 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-10 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-10 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-10 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-11 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-11 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-11 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-11 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-11 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-11 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-2 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-2 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-2 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-2 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-2 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-2 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-3 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-3 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-3 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-3 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-3 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-3 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-4 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-4 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-4 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-4 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-4 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-4 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-5 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-5 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-5 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-5 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-5 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-5 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-6 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-6 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-6 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-6 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-6 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-6 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-7 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-7 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-7 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-7 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-7 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-7 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-8 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-8 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-8 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-8 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-8 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-8 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a OACtrl-9 OA System Mixed Air Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a OACtrl-9 OA System Mixed Air Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilClg-9 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilClg-9 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
     BaseSys7or3a CoilHtg-9 Outlet Node OS Default SPM,    !- Name
     Temperature,              !- Control Variable
     Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Reference Setpoint Node Name
-    Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Fan Inlet Node Name
     Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Fan Outlet Node Name
     Campus_BaseSys7or3a CoilHtg-9 Outlet Node;    !- Setpoint Node or NodeList Name
 SetpointManager:MixedAir,
@@ -156911,6 +157187,498 @@ Table:Lookup,
     ,                         !- External File Starting Row Number
     0.81,                     !- Output Value 1
     0.76;                     !- Output Value 2
+Schedule:Constant,
+    BaseSys13 SuppCoilHtg AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys13 SuppCoilHtg,    !- Name
+    HVAC_Avail/Kitchen Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys13 CoilHtg Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys13 CoilHtg CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys13 CoilHtg;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys13_SuppCoilHtg_Avail,    !- Name
+    BaseSys13 SuppCoilHtg AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys13_SuppCoilHtg_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys13_SuppCoilHtg_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys13_SuppCoilHtg_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys13_SuppCoilHtg_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys13_SuppCoilHtg_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys13 SuppCoilHtg Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys13 SupFan Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys13 SupFan Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys13 SuppCoilHtg Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-10 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-10,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-10 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-10 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-10;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_10_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-10 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_10_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_10_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_10_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_10_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_10_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-10 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-10 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-11 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-11,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-11 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-11 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-11;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_11_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-11 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_11_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_11_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_11_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_11_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_11_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-11 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-11 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-2 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-2,    !- Name
+    HVAC_Avail/Classrooms & Library Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-2 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-2 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-2;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_2_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-2 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_2_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_2_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_2_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_2_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_2_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-2 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-2 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-3 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-3,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-3 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-3 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-3;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_3_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-3 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_3_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_3_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_3_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_3_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_3_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-3 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-3 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-4 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-4,    !- Name
+    HVAC_Avail/Classrooms & Library Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-4 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-4 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-4;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_4_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-4 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_4_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_4_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_4_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_4_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_4_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-4 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-4 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-5 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-5,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-5 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-5 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-5;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_5_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-5 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_5_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_5_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_5_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_5_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_5_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-5 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-5 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-6 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-6,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-6 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-6 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-6;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_6_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-6 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_6_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_6_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_6_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_6_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_6_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-6 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-6 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-7 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-7,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-7 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-7 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-7;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_7_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-7 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_7_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_7_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_7_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_7_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_7_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-7 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-7 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-8 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-8,    !- Name
+    HVAC_Avail/Classrooms & Library Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-8 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-8 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-8;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_8_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-8 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_8_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_8_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_8_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_8_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_8_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-8 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-8 Outlet Node;    !- Setpoint Node or NodeList Name
+Schedule:Constant,
+    BaseSys7or3a SuppCoilHtg-9 AvailSch,    !- Name
+    On Off Limits,            !- Schedule Type Limits Name
+    1;                        !- Hourly Value
+Coil:Heating:Electric,
+    BaseSys7or3a SuppCoilHtg-9,    !- Name
+    HVAC_Avail/Offices & Other Year,    !- Availability Schedule Name
+    1,                        !- Efficiency
+    autosize,                 !- Nominal Capacity {W}
+    Campus_BaseSys7or3a CoilHtg-9 Outlet Node,    !- Air Inlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Air Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node;    !- Temperature Setpoint Node Name
+CoilSystem:Heating:DX,
+    BaseSys7or3a CoilHtg-9 CoilSystem,    !- Name
+    Always On Discrete,       !- Availability Schedule Name
+    Coil:Heating:DX:SingleSpeed,    !- Heating Coil Object Type
+    BaseSys7or3a CoilHtg-9;    !- Heating Coil Name
+EnergyManagementSystem:Actuator,
+    BaseSys7or3a_SuppCoilHtg_9_Avail,    !- Name
+    BaseSys7or3a SuppCoilHtg-9 AvailSch,    !- Actuated Component Unique Name
+    Schedule:Constant,        !- Actuated Component Type
+    Schedule Value;           !- Actuated Component Control Type
+EnergyManagementSystem:ProgramCallingManager,
+    BaseSys7or3a_SuppCoilHtg_9_Avail_Setter_Mgr,    !- Name
+    BeginTimestepBeforePredictor,    !- EnergyPlus Model Calling Point
+    BaseSys7or3a_SuppCoilHtg_9_Avail_Setter;    !- Program Name 1
+EnergyManagementSystem:Program,
+    BaseSys7or3a_SuppCoilHtg_9_Avail_Setter,    !- Name
+    SET LockoutSetPt = ( 35.000 - 32 ) * 5 / 9,    !- Program Line 1
+    IF OutdoorDBTemp >= LockoutSetPt,    !- Program Line 2
+    SET BaseSys7or3a_SuppCoilHtg_9_Avail = 0,    !- Program Line 3
+    ELSE,                     !- Program Line 4
+    SET BaseSys7or3a_SuppCoilHtg_9_Avail = 1,    !- Program Line 5
+    ENDIF;                    !- Program Line 6
+SetpointManager:MixedAir,
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node OS Default SPM,    !- Name
+    Temperature,              !- Control Variable
+    Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Reference Setpoint Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node,    !- Fan Inlet Node Name
+    Campus_BaseSys7or3a SupFan-9 Outlet Node,    !- Fan Outlet Node Name
+    Campus_BaseSys7or3a SuppCoilHtg-9 Outlet Node;    !- Setpoint Node or NodeList Name
 !-Generator IDFEditor 1.51
 !-Option SortedOrder
 !-NOTE: All comments with '!-' are ignored by the IDFEditor and are generated automatically.
