@@ -114957,6 +114957,102 @@ Schedule:Year,
   SchoolK8MPRPeopleActivityLevelWk28, 12,6,12,12,
   SchoolK8MPRPeopleActivityLevelWk29, 12,13,12,19,
   SchoolK8MPRPeopleActivityLevelWk30, 12,20,12,31 ;
+!-   ===========  SCHOOL LARGE KITCHEN EXHAUST HOOD (clone of SchoolHigh) ===========
+Schedule:Day:Hourly,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD, Fraction,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9 ;
+Schedule:Day:Hourly,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSat, Fraction,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9 ;
+Schedule:Day:Hourly,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun, Fraction,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9 ;
+Schedule:Week:Daily,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWk,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSat,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun ;
+Schedule:Year,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfm, Fraction,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWk, 1,1,12,31 ;
 !-Generator IDFEditor 1.55
 !-Option SortedOrder
 !-NOTE: All comments with '!-' are ignored by the IDFEditor and are generated automatically.
@@ -117716,7 +117812,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,      !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,      !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
@@ -117730,7 +117826,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,    !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,    !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
@@ -117744,7 +117840,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,     !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,     !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
@@ -117758,7 +117854,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,      !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,      !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
@@ -117772,7 +117868,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,     !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,     !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
@@ -117814,7 +117910,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,     !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,     !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
@@ -117828,7 +117924,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,     !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,     !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
@@ -117842,7 +117938,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     Flow/ExteriorWallArea,    !- Design Flow Rate Calculation Method
     ,                         !- Design Flow Rate
     ,                         !- Flow Rate per Floor Area
-    3.06334420052107E-03,         !- Flow Rate per Exterior Surface Area
+    3.06338468687131E-03,         !- Flow Rate per Exterior Surface Area
     ,                         !- Air Changes per Hour
     0,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
