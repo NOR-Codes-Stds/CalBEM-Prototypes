@@ -1344,6 +1344,33 @@ Schedule:Day:Hourly,
   57.3,
   57.3,
   57.3 ;
+! Temperature in �F (IP Units)
+Schedule:Day:Hourly,
+  SHWSystemSetpointTemp140Daily, Temperature,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60,
+  60 ;
 Schedule:Week:Daily,
   SHWSystemSetpointTemp135Wk,
   SHWSystemSetpointTemp135Daily,
@@ -1358,9 +1385,26 @@ Schedule:Week:Daily,
   SHWSystemSetpointTemp135Daily,
   SHWSystemSetpointTemp135Daily,
   SHWSystemSetpointTemp135Daily ;
+  Schedule:Week:Daily,
+  SHWSystemSetpointTemp140Wk,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily,
+  SHWSystemSetpointTemp140Daily ;
 Schedule:Year,
   SHWSystemSetpointTemp135, Temperature,
   SHWSystemSetpointTemp135Wk, 1,1,12,31 ;
+Schedule:Year,
+  SHWSystemSetpointTemp140, Temperature,
+  SHWSystemSetpointTemp140Wk, 1,1,12,31 ;
 ! Temperature in �F (IP Units)
 Schedule:Day:Hourly,
   TargetSHWTemp130Daily, Temperature,
@@ -43968,12 +44012,12 @@ Schedule:Day:Hourly,
   0.3 ;
 Schedule:Day:Hourly,
   RestaurantSitDownRestaurantLightsSun, Fraction,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
   0.2,
-  0.15,
-  0.15,
-  0.15,
-  0.15,
-  0.15,
   0.3,
   0.6699999999999999,
   0.73,
@@ -44198,14 +44242,14 @@ Schedule:Day:Hourly,
   0.35,
   0.4,
   0.55,
-  0.55,
+  0.6,
   0.5,
   0.55,
-  0.4,
-  0.3 ;
+  0.45,
+  0.25 ;
 Schedule:Day:Hourly,
   RestaurantSitDownRestaurantServiceHotWaterSun, Fraction,
-  0.25,
+  0.2,
   0.0,
   0.0,
   0.0,
@@ -44215,20 +44259,20 @@ Schedule:Day:Hourly,
   0.3,
   0.3,
   0.5,
+  0.45,
   0.5,
   0.5,
+  0.45,
   0.4,
   0.4,
-  0.3,
-  0.3,
-  0.3,
+  0.35,
   0.4,
+  0.55,
+  0.6,
   0.5,
-  0.5,
-  0.4,
-  0.5,
-  0.4,
-  0.2 ;
+  0.55,
+  0.45,
+  0.25 ;
 Schedule:Day:Hourly,
   RestaurantSitDownRestaurantInfiltrationWD, Fraction,
   0.25,
@@ -44679,12 +44723,12 @@ Schedule:Day:Hourly,
   0.3 ;
 Schedule:Day:Hourly,
   RestaurantSitDownKitchenLightsSun, Fraction,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
   0.2,
-  0.15,
-  0.15,
-  0.15,
-  0.15,
-  0.15,
   0.3,
   0.6699999999999999,
   0.73,
@@ -44897,7 +44941,7 @@ Schedule:Day:Hourly,
   0.0,
   0.0,
   0.2,
-  0.2,
+  0.3,
   0.3,
   0.3,
   0.45,
@@ -44913,7 +44957,7 @@ Schedule:Day:Hourly,
   0.5,
   0.55,
   0.4,
-  0.2 ;
+  0.3 ;
 Schedule:Day:Hourly,
   RestaurantSitDownKitchenServiceHotWaterSun, Fraction,
   0.25,
@@ -44927,19 +44971,19 @@ Schedule:Day:Hourly,
   0.3,
   0.3,
   0.3,
+  0.45,
+  0.45,
+  0.45,
+  0.4,
+  0.4,
+  0.35,
+  0.4,
+  0.55,
+  0.55,
   0.5,
+  0.55,
   0.4,
-  0.4,
-  0.3,
-  0.3,
-  0.3,
-  0.4,
-  0.5,
-  0.5,
-  0.4,
-  0.5,
-  0.4,
-  0.2 ;
+  0.3 ;
 Schedule:Day:Hourly,
   RestaurantSitDownKitchenInfiltrationWD, Fraction,
   0.25,
@@ -64269,18 +64313,18 @@ Schedule:Day:Hourly,
   1.0,
   1.0,
   1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
   1.0,
   1.0,
   1.0,
@@ -64295,18 +64339,18 @@ Schedule:Day:Hourly,
   1.0,
   1.0,
   1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
   1.0,
   1.0,
   1.0,
@@ -64898,82 +64942,82 @@ Schedule:Day:Hourly,
   0.02 ;
 Schedule:Day:Hourly,
   WarehouseBulkStorageInfiltrationWD, Fraction,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0 ;
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00 ;
 Schedule:Day:Hourly,
   WarehouseBulkStorageInfiltrationSat, Fraction,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0 ;
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00 ;
 Schedule:Day:Hourly,
   WarehouseBulkStorageInfiltrationSun, Fraction,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0 ;
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  1.00 ;
 ! Temperature in �F (IP Units)
 Schedule:Day:Hourly,
   WarehouseBulkStorageHtgSetptWD, Temperature,
@@ -65057,56 +65101,56 @@ Schedule:Day:Hourly,
   10.0 ;
 Schedule:Day:Hourly,
   WarehouseBulkStorageForkliftEquipmentWD, Fraction,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.5,
-  0.5,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0 ;
+  0.32,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.33,
+  0.67,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  0.99,
+  0.65 ;
 Schedule:Day:Hourly,
   WarehouseBulkStorageForkliftEquipmentSat, Fraction,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.2,
-  0.5,
-  0.5,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0 ;
+  0.32,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.05,
+  0.33,
+  0.67,
+  1.00,
+  1.00,
+  1.00,
+  1.00,
+  0.99,
+  0.65 ;
 Schedule:Day:Hourly,
   WarehouseBulkStorageForkliftEquipmentSun, Fraction,
   0.05,
@@ -65611,25 +65655,25 @@ Schedule:Day:Hourly,
   1.0,
   1.0,
   1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0,
-  1.0 ;
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50,
+  0.50 ;
 Schedule:Day:Hourly,
   WarehouseOfficeInfiltrationSat, Fraction,
   1.0,
@@ -114957,6 +115001,102 @@ Schedule:Year,
   SchoolK8MPRPeopleActivityLevelWk28, 12,6,12,12,
   SchoolK8MPRPeopleActivityLevelWk29, 12,13,12,19,
   SchoolK8MPRPeopleActivityLevelWk30, 12,20,12,31 ;
+!-   ===========  SCHOOL LARGE KITCHEN EXHAUST HOOD (clone of SchoolHigh) ===========
+Schedule:Day:Hourly,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD, Fraction,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9 ;
+Schedule:Day:Hourly,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSat, Fraction,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9 ;
+Schedule:Day:Hourly,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun, Fraction,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9 ;
+Schedule:Week:Daily,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWk,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSat,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWD,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmSun ;
+Schedule:Year,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfm, Fraction,
+  SchoolLargeKitchenExhaustHoodEqualOrLessThan5000cfmWk, 1,1,12,31 ;
 !-Generator IDFEditor 1.55
 !-Option SortedOrder
 !-NOTE: All comments with '!-' are ignored by the IDFEditor and are generated automatically.
@@ -115526,6 +115666,109 @@ Schedule:Compact,
     For: AllDays,            !- Field 2
     Until: 24:00,            !- Field 3
     4;                       !- Field 4
+Schedule:Compact,
+    RestaurantFastFoodDoorInfiltration,  !- Name
+    fraction,                !- Schedule Type Limits Name
+    Through: 12/31,          !- Field 1
+    For: Weekdays,           !- Field 2
+    Until: 06:00,            !- Field 3
+    0.0,                     !- Field 4
+    Until: 07:00,            !- Field 5
+    0.144,                   !- Field 6
+    Until: 10:00,            !- Field 7
+    0.462,                   !- Field 8
+    Until: 11:00,            !- Field 9
+    0.258,                   !- Field 10
+    Until: 12:00,            !- Field 11
+    0.558,                   !- Field 12
+    Until: 13:00,            !- Field 13
+    0.829,                   !- Field 14
+    Until: 14:00,            !- Field 15
+    0.74,                    !- Field 16
+    Until: 15:00,            !- Field 17
+    0.462,                   !- Field 18
+    Until: 16:00,            !- Field 19
+    0.258,                   !- Field 20
+    Until: 17:00,            !- Field 21
+    0.363,                   !- Field 22
+    Until: 18:00,            !- Field 23
+    0.558,                   !- Field 24
+    Until: 21:00,            !- Field 25
+    0.829,                   !- Field 26
+    Until: 22:00,            !- Field 27
+    0.558,                   !- Field 28
+    Until: 23:00,            !- Field 29
+    0.363,                   !- Field 30
+    Until: 24:00,            !- Field 31
+    0.258,                   !- Field 32
+    For: SummerDesignDay,    !- Field 33
+    Until: 24:00,            !- Field 34
+    1.0,                     !- Field 35
+    For: WinterDesignDay,    !- Field 36
+    Until: 24:00,            !- Field 37
+    0.0,                     !- Field 38
+    For: Saturday,           !- Field 39
+    Until: 06:00,            !- Field 40
+    0.0,                     !- Field 41
+    Until: 07:00,            !- Field 42
+    0.144,                   !- Field 43
+    Until: 09:00,            !- Field 44
+    0.558,                   !- Field 45
+    Until: 10:00,            !- Field 46
+    0.462,                   !- Field 47
+    Until: 11:00,            !- Field 48
+    0.258,                   !- Field 49
+    Until: 12:00,            !- Field 50
+    0.462,                   !- Field 51
+    Until: 14:00,            !- Field 52
+    0.558,                   !- Field 53
+    Until: 15:00,            !- Field 54
+    0.462,                   !- Field 55
+    Until: 18:00,            !- Field 56
+    0.363,                   !- Field 57
+    Until: 19:00,            !- Field 58
+    0.74,                    !- Field 59
+    Until: 20:00,            !- Field 60
+    0.915,                   !- Field 61
+    Until: 21:00,            !- Field 62
+    0.74,                    !- Field 63
+    Until: 22:00,            !- Field 64
+    0.65,                    !- Field 65
+    Until: 23:00,            !- Field 66
+    0.558,                   !- Field 67
+    Until: 24:00,            !- Field 68
+    0.363,                   !- Field 69
+    For: Sunday Holidays AllOtherDays,  !- Field 70
+    Until: 06:00,            !- Field 71
+    0.0,                     !- Field 72
+    Until: 07:00,            !- Field 73
+    0.144,                   !- Field 74
+    Until: 09:00,            !- Field 75
+    0.558,                   !- Field 76
+    Until: 11:00,            !- Field 77
+    0.258,                   !- Field 78
+    Until: 12:00,            !- Field 79
+    0.363,                   !- Field 80
+    Until: 14:00,            !- Field 81
+    0.558,                   !- Field 82
+    Until: 15:00,            !- Field 83
+    0.363,                   !- Field 84
+    Until: 16:00,            !- Field 85
+    0.258,                   !- Field 86
+    Until: 17:00,            !- Field 87
+    0.363,                   !- Field 88
+    Until: 18:00,            !- Field 89
+    0.462,                   !- Field 90
+    Until: 19:00,            !- Field 91
+    0.558,                   !- Field 92
+    Until: 20:00,            !- Field 93
+    0.65,                    !- Field 94
+    Until: 21:00,            !- Field 95
+    0.74,                    !- Field 96
+    Until: 22:00,            !- Field 97
+    0.462,                   !- Field 98
+    Until: 24:00,            !- Field 99
+    0.258;                   !- Field 100
 !-   ===========  ALL OBJECTS IN CLASS: ZONE ===========
 Zone,
     Dining,                  !- Name
@@ -115742,7 +115985,7 @@ ZoneInfiltration:DesignFlowRate,
     ,                        !- Flow Rate per Floor Area {m3/s-m2}
     1.9916484628969E-03,          !- Flow Rate per Exterior Surface Area {m3/s-m2}
     ,                        !- Air Changes per Hour {1/hr}
-    1,                       !- Constant Term Coefficient
+    0,                       !- Constant Term Coefficient
     0,                       !- Temperature Term Coefficient
     0.224051539,             !- Velocity Term Coefficient
     0,                       !- Velocity Squared Term Coefficient
@@ -115756,11 +115999,37 @@ ZoneInfiltration:DesignFlowRate,
     ,                        !- Flow Rate per Floor Area {m3/s-m2}
     1.9916484628969E-03,         !- Flow Rate per Exterior Surface Area {m3/s-m2}
     ,                        !- Air Changes per Hour {1/hr}
-    1,                       !- Constant Term Coefficient
+    0,                       !- Constant Term Coefficient
     0,                       !- Temperature Term Coefficient
     0.224051539,             !- Velocity Term Coefficient
     0,                       !- Velocity Squared Term Coefficient
     Outdoor;                 !- Density Basis
+ZoneInfiltration:DesignFlowRate,
+    Dining_Door_Infiltration,!- Name
+    Dining,                  !- Zone or ZoneList or Space or SpaceList Name
+    RestaurantFastFoodDoorInfiltration,  !- Schedule Name
+    Flow/Zone,               !- Design Flow Rate Calculation Method
+    0.902834611,             !- Design Flow Rate {m3/s}
+    ,                        !- Flow Rate per Floor Area {m3/s-m2}
+    ,                        !- Flow Rate per Exterior Surface Area {m3/s-m2}
+    ,                        !- Air Changes per Hour {1/hr}
+    1.0,                     !- Constant Term Coefficient
+    0.0,                     !- Temperature Term Coefficient
+    0.0,                     !- Velocity Term Coefficient
+    0.0;                     !- Velocity Squared Term Coefficient
+ZoneInfiltration:DesignFlowRate,
+    attic_Infiltration,      !- Name
+    attic,                   !- Zone or ZoneList or Space or SpaceList Name
+    Always On Discrete,      !- Schedule Name
+    Flow/Zone,               !- Design Flow Rate Calculation Method
+    0.0729,                  !- Design Flow Rate {m3/s}
+    ,                        !- Flow Rate per Floor Area {m3/s-m2}
+    ,                        !- Flow Rate per Exterior Surface Area {m3/s-m2}
+    ,                        !- Air Changes per Hour {1/hr}
+    1.0000,                  !- Constant Term Coefficient
+    0.0000,                  !- Temperature Term Coefficient
+    0.0000,                  !- Velocity Term Coefficient
+    0.0000;                  !- Velocity Squared Term Coefficient
 !-   ===========  ALL OBJECTS IN CLASS: EXTERIOR:LIGHTS ===========
 Exterior:Lights,
     ExtLights_Motion_RestaurantFastFood,  !- Name
@@ -115793,7 +116062,7 @@ DesignSpecification:OutdoorAir,
 Sizing:Plant,
     NonResBaseGasSHWSystem,  !- Plant or Condenser Loop Name
     Heating,                 !- Loop Type
-    57.2222222222223,        !- Design Loop Exit Temperature {C}
+    60,                      !- Design Loop Exit Temperature {C}
     44.4444444444444,        !- Loop Design Temperature Difference {deltaC}
     NonCoincident,           !- Sizing Option
     1;                       !- Zone Timesteps in Averaging Window
@@ -116021,11 +116290,11 @@ Pump:VariableSpeed,
 WaterHeater:Mixed,
     NonResBaseGasWaterHeater,!- Name
     0.2839058838,  !- Tank Volume {m3}
-    SHWSystemSetpointTemp135,!- Setpoint Temperature Schedule Name
+    SHWSystemSetpointTemp140,!- Setpoint Temperature Schedule Name
     2,                       !- Deadband Temperature Difference {deltaC}
     82,                      !- Maximum Temperature Limit {C}
     Modulate,                !- Heater Control Type
-    8973.51602721668,  !- Heater Maximum Capacity {W}
+    17584,  !- Heater Maximum Capacity {W}
     0,                       !- Heater Minimum Capacity {W}
     0,                       !- Heater Ignition Minimum Flow Rate {m3/s}
     0,                       !- Heater Ignition Delay {s}
@@ -116103,12 +116372,12 @@ PlantEquipmentOperationSchemes,
     NonResBaseGasSHWSystem Operation Schemes,  !- Name
     PlantEquipmentOperation:HeatingLoad,  !- Control Scheme 1 Object Type
     NonResBaseGasSHWSystem Heating Operation Scheme,  !- Control Scheme 1 Name
-    TargetSHWTemp135;        !- Control Scheme 1 Schedule Name
+    Always On Discrete;      !- Control Scheme 1 Schedule Name
 !-   ===========  ALL OBJECTS IN CLASS: SETPOINTMANAGER:SCHEDULED ===========
 SetpointManager:Scheduled,
     NonResBaseGasSHWSystem SPM Scheduled,  !- Name
     Temperature,             !- Control Variable
-    TargetSHWTemp135,        !- Schedule Name
+    SHWSystemSetpointTemp140,!- Schedule Name
     NonResBaseGasSHWSystem Supply Mixer Outlet Node;  !- Setpoint Node or NodeList Name
 !-   ===========  ALL OBJECTS IN CLASS: WATERUSE:EQUIPMENT ===========
 WaterUse:Equipment,
@@ -116198,8 +116467,8 @@ Sizing:Zone,
     HumidityRatioDifference, !- Zone Latent Heating Design Supply Air Humidity Ratio Input Method
     ,                        !- Zone Humidification Design Supply Air Humidity Ratio {kgWater/kgDryAir}
     0.005,                   !- Zone Humidification Design Supply Air Humidity Ratio Difference {kgWater/kgDryAir}
-    ,                        !- Zone Humidistat Dehumidification Set Point Schedule Name {percent}
-    ,                        !- Zone Humidistat Humidification Set Point Schedule Name {percent}
+    ,                        !- Zone Humidistat Dehumidification Set Point Schedule Name
+    ,                        !- Zone Humidistat Humidification Set Point Schedule Name
     Coincident;              !- Type of Space Sum to Use
 Sizing:Zone,
     Kitchen,                 !- Zone or ZoneList Name
@@ -116217,7 +116486,7 @@ Sizing:Zone,
     DesignDay,               !- Cooling Design Air Flow Method
     0,                       !- Cooling Design Air Flow Rate {m3/s}
     0,                       !- Cooling Minimum Air Flow per Zone Floor Area {m3/s-m2}
-    0,                       !- Cooling Minimum Air Flow {m3/s}
+    1.511411686848,          !- Cooling Minimum Air Flow {m3/s}
     0,                       !- Cooling Minimum Air Flow Fraction
     DesignDayWithLimit,      !- Heating Design Air Flow Method
     0,                       !- Heating Design Air Flow Rate {m3/s}
@@ -116236,8 +116505,8 @@ Sizing:Zone,
     HumidityRatioDifference, !- Zone Latent Heating Design Supply Air Humidity Ratio Input Method
     ,                        !- Zone Humidification Design Supply Air Humidity Ratio {kgWater/kgDryAir}
     0.005,                   !- Zone Humidification Design Supply Air Humidity Ratio Difference {kgWater/kgDryAir}
-    ,                        !- Zone Humidistat Dehumidification Set Point Schedule Name {percent}
-    ,                        !- Zone Humidistat Humidification Set Point Schedule Name {percent}
+    ,                        !- Zone Humidistat Dehumidification Set Point Schedule Name
+    ,                        !- Zone Humidistat Humidification Set Point Schedule Name
     Coincident;              !- Type of Space Sum to Use
 !-   ===========  ALL OBJECTS IN CLASS: SIZING:SYSTEM ===========
 Sizing:System,
@@ -116396,10 +116665,10 @@ ZoneHVAC:EquipmentConnections,
 Fan:ConstantVolume,
     BaseSys3a-Dining SupFan, !- Name
     RestaurantFastFoodRestaurantHVACAvail,  !- Availability Schedule Name
-    0.546,                 !- Fan Total Efficiency
+    0.56875,                 !- Fan Total Efficiency
     622.1,           !- Pressure Rise {Pa}
     autosize,                !- Maximum Flow Rate {m3/s}
-    0.84,                   !- Motor Efficiency
+    0.875,                   !- Motor Efficiency
     1,                       !- Motor In Airstream Fraction
     BaseSys3a-Dining CoilHtg Outlet Node,  !- Air Inlet Node Name
     BaseSys3a-Dining SupFan Outlet Node,  !- Air Outlet Node Name
@@ -116421,7 +116690,7 @@ Fan:ZoneExhaust,
     RestaurantFastFoodKitchenHVACAvail,  !- Availability Schedule Name
     0.4325,                  !- Fan Total Efficiency
     595.957647695,           !- Pressure Rise {Pa}
-    1.13267386368,           !- Maximum Flow Rate {m3/s}
+    1.512,           !- Maximum Flow Rate {m3/s}
     Kitchen BaseExhFan Inlet Node,  !- Air Inlet Node Name
     Kitchen BaseExhFan Outlet Node,  !- Air Outlet Node Name
     General,                 !- End-Use Subcategory
@@ -116448,7 +116717,7 @@ Coil:Cooling:DX:SingleSpeed,
     Always On Discrete,      !- Availability Schedule Name
     autosize,                !- Gross Rated Total Cooling Capacity {W}
     Autosize,                !- Gross Rated Sensible Heat Ratio
-    3.84,        !- Gross Rated Cooling COP {W/W}
+    3.91,        !- Gross Rated Cooling COP {W/W}
     autosize,                !- Rated Air Flow Rate {m3/s}
     773.3,                   !- 2017 Rated Evaporator Fan Power Per Volume Flow Rate {W/(m3/s)}
     ,                        !- 2023 Rated Evaporator Fan Power Per Volume Flow Rate {W/(m3/s)}
@@ -116604,7 +116873,7 @@ Controller:OutdoorAir,
     autosize,                !- Maximum Outdoor Air Flow Rate {m3/s}
     FixedDryBulb,            !- Economizer Control Type
     ModulateFlow,            !- Economizer Control Action Type
-    21.6666666666667,        !- Economizer Maximum Limit Dry-Bulb Temperature {C}
+    23.8888888888889,        !- Economizer Maximum Limit Dry-Bulb Temperature {C}
     116300,                  !- Economizer Maximum Limit Enthalpy {J/kg}
     ,                        !- Economizer Maximum Limit Dewpoint Temperature {C}
     ,                        !- Electronic Enthalpy Limit Curve Name
@@ -116632,7 +116901,7 @@ Controller:OutdoorAir,
     Autosize,                !- Maximum Outdoor Air Flow Rate {m3/s}
     FixedDryBulb,            !- Economizer Control Type
     ModulateFlow,            !- Economizer Control Action Type
-    21.6666666666667,        !- Economizer Maximum Limit Dry-Bulb Temperature {C}
+    23.8888888888889,        !- Economizer Maximum Limit Dry-Bulb Temperature {C}
     116300,                  !- Economizer Maximum Limit Enthalpy {J/kg}
     ,                        !- Economizer Maximum Limit Dewpoint Temperature {C}
     ,                        !- Electronic Enthalpy Limit Curve Name
