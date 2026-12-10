@@ -315,7 +315,7 @@ Material,
 Material,
     ExtWall_MassHeavy_NonRes Insulation,  !- Name
     Smooth,                  !- Roughness
-    8.75381244347619E-05,  !- Thickness {m}
+    4.01038714847946E-04,  !- Thickness {m}
     0.0230187710627394,      !- Conductivity {W/m-K}
     16.0184633739601,        !- Density {kg/m3}
     1130.436,                !- Specific Heat {J/kg-K}
@@ -126046,6 +126046,906 @@ ZONELIST,
     F2_9_LAUNDRY,             !- Zone 30 Name
     L1_PARKING_GARAGE,        !- Zone 31 Name
     L2_PARKING_GARAGE;        !- Zone 32 Name
+PEOPLE,
+    People_F1_BUSINESS_CENTER,    !- Name
+    F1_BUSINESS_CENTER,       !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    0.7179528247945384,       !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    MeetingAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F1_FITNESS_CENTER,    !- Name
+    F1_FITNESS_CENTER,        !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.152782e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    CommonAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F1_LEASING_OFFICE,    !- Name
+    F1_LEASING_OFFICE,        !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.076391e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    FunctionalAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F1_LOUNGE,         !- Name
+    F1_LOUNGE,                !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    0.7179528247945384,       !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    CommonAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F1_RETAIL_E_CORE,    !- Name
+    F1_RETAIL_E_CORE,         !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseRetailOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.797573e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    RetailSalePeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F1_RETAIL_E_OUTER,    !- Name
+    F1_RETAIL_E_OUTER,        !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseRetailOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.797573e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    RetailSalePeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F1_RETAIL_W_CORE,    !- Name
+    F1_RETAIL_W_CORE,         !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseRetailOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.797573e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    RetailSalePeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F1_RETAIL_W_OUTER,    !- Name
+    F1_RETAIL_W_OUTER,        !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseRetailOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.797573e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    RetailSalePeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_1_BED_N,       !- Name
+    F10_1_BED_N,              !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.379856e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_1_BED_SE,      !- Name
+    F10_1_BED_SE,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.379856e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_1_BED_SW,      !- Name
+    F10_1_BED_SW,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.379856e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_2_BED_NE,      !- Name
+    F10_2_BED_NE,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_2_BED_NW,      !- Name
+    F10_2_BED_NW,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_2_BED_N_CORE,    !- Name
+    F10_2_BED_N_CORE,         !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_2_BED_SE,      !- Name
+    F10_2_BED_SE,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_2_BED_SW,      !- Name
+    F10_2_BED_SW,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_STUDIO_N,      !- Name
+    F10_STUDIO_N,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.993114e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_1_BED_N,      !- Name
+    F2_9_1_BED_N,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.379856e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_1_BED_SE,     !- Name
+    F2_9_1_BED_SE,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.379856e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_1_BED_SW,     !- Name
+    F2_9_1_BED_SW,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.379856e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_2_BED_NE,     !- Name
+    F2_9_2_BED_NE,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_2_BED_NW,     !- Name
+    F2_9_2_BED_NW,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_2_BED_N_CORE,    !- Name
+    F2_9_2_BED_N_CORE,        !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_2_BED_SE,     !- Name
+    F2_9_2_BED_SE,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_2_BED_SW,     !- Name
+    F2_9_2_BED_SW,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    2.989671e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_STUDIO_N,     !- Name
+    F2_9_STUDIO_N,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialLivingOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.993114e-02,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    ResidentialSpcPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_CORRIDOR,      !- Name
+    F10_CORRIDOR,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.076391e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    CommonAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_CORRIDOR,     !- Name
+    F2_9_CORRIDOR,            !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.076391e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    CommonAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F10_LAUNDRY,       !- Name
+    F10_LAUNDRY,              !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.076391e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    CommonAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
+PEOPLE,
+    People_F2_9_LAUNDRY,      !- Name
+    F2_9_LAUNDRY,             !- Zone or ZoneList or Space or SpaceList Name
+    ApartmentHighRiseResidentialCommonOccupancy,    !- Number of People Schedule Name
+    People/Area,              !- Number of People Calculation Method
+    ,                         !- Number of People
+    1.076391e-01,             !- People per Floor Area
+    ,                         !- Floor Area per Person
+    0.3,                      !- Fraction Radiant
+    autocalculate,            !- Sensible Heat Fraction
+    CommonAreaPeopleActivityLevel,    !- Activity Level Schedule Name
+    3.82e-08,                 !- Carbon Dioxide Generation Rate
+    No,                       !- Enable ASHRAE 55 Comfort Warnings
+    EnclosureAveraged,        !- Mean Radiant Temperature Calculation Type
+    ,                         !- Surface NameAngle Factor List Name
+    ,                         !- Work Efficiency Schedule Name
+    ClothingInsulationSchedule,    !- Clothing Insulation Calculation Method
+    ,                         !- Clothing Insulation Calculation Method Schedule Name
+    ,                         !- Clothing Insulation Schedule Name
+    ,                         !- Air Velocity Schedule Name
+    ,                         !- Thermal Comfort Model 1 Type
+    ,                         !- Thermal Comfort Model 2 Type
+    ,                         !- Thermal Comfort Model 3 Type
+    ,                         !- Thermal Comfort Model 4 Type
+    ,                         !- Thermal Comfort Model 5 Type
+    ,                         !- Thermal Comfort Model 6 Type
+    ,                         !- Thermal Comfort Model 7 Type
+    ,                         !- Ankle Level Air Velocity Schedule Name
+    15.56,                    !- Cold Stress Temperature Threshold
+    30;                       !- Heat Stress Temperature Threshold
 LIGHTS,
     Lights_F1_BUSINESS_CENTER,    !- Name
     F1_BUSINESS_CENTER,       !- Zone or ZoneList or Space or SpaceList Name
@@ -126537,7 +127437,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126551,7 +127451,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126565,7 +127465,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126579,7 +127479,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,        !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126593,7 +127493,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126607,7 +127507,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126621,7 +127521,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126635,7 +127535,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126649,7 +127549,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,      !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126663,7 +127563,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126677,7 +127577,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126691,7 +127591,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126705,7 +127605,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126719,7 +127619,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126733,7 +127633,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126747,7 +127647,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126761,7 +127661,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126775,7 +127675,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126789,7 +127689,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126803,7 +127703,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126817,7 +127717,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126831,7 +127731,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126845,7 +127745,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126859,7 +127759,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126873,7 +127773,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126887,7 +127787,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126901,7 +127801,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126915,7 +127815,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126929,7 +127829,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,      !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126943,7 +127843,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,     !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126957,7 +127857,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 ZONEINFILTRATION:DESIGNFLOWRATE,
@@ -126971,7 +127871,7 @@ ZONEINFILTRATION:DESIGNFLOWRATE,
     0.615794224736594,    !- Air Changes per Hour
     1,                        !- Constant Term Coefficient
     0,                        !- Temperature Term Coefficient
-    0,                        !- Velocity Term Coefficient
+    0.224051539,              !- Velocity Term Coefficient
     0,                        !- Velocity Squared Term Coefficient
     Outdoor;                  !- Density Basis
 EXTERIOR:LIGHTS,
@@ -136837,7 +137737,7 @@ Fan:VariableVolume,
     General;                 !- End-Use Subcategory
 Fan:VariableVolume,
     PropSys6 Fan-2,          !- Name
-    ApartmentHighRiseRetailHVACAvail,  !- Availability Schedule Name
+    ApartmentHighRiseResidentialCommonHVACAvail,  !- Availability Schedule Name
     0.5915,                 !- Fan Total Efficiency
     1388.53,          !- Pressure Rise {Pa}
     AutoSize,                !- Maximum Flow Rate {m3/s}
@@ -136856,7 +137756,7 @@ Fan:VariableVolume,
     General;                 !- End-Use Subcategory
 Fan:VariableVolume,
     PropSys6 Fan-3,          !- Name
-    ApartmentHighRiseRetailHVACAvail,  !- Availability Schedule Name
+    ApartmentHighRiseResidentialCommonHVACAvail,  !- Availability Schedule Name
     0.56875,                 !- Fan Total Efficiency
     1388.53,          !- Pressure Rise {Pa}
     AutoSize,                !- Maximum Flow Rate {m3/s}
