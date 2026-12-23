@@ -15,6 +15,11 @@ This directory contains documentation files related to the CalBEM prototype mode
 - `HVAC Sizing Approach-14June2024`: details the HVAC sizing approach.
 - `Low-rise Multifamily-Validation-08Jan2025-Clean`: explains the validation approach and presents the validated results of the Low-rise Multifamily IDF models.
 
-## Nonresidential Models: the following documents provide details on the Low-rise Multifamily models:
-- `Prototypes_Nonres_Composition_Draft_Memo_31May2023_Final`: outlines the mix of prototype models that most accurately represent the building stock of nonresidential and midrise and highrise multifamily buildings in California - developed based on the California building stock assessment.
-- `NonRes-Vintage bins-Draft Report-30Nov2023-Final`: outlines the features that were investigated to identify the vintage bins and provides the rationale for selecting those bins for the stock of nonresidential buildings in California. Additionally, the report presents the distribution of the nonresidential building floor area according to the proposed vintage bins.
+## Nonresidential Models: the following documents provide details on the Nonresidential models:
+- `Documentation/CalBEM_Prototypes_Updates_Summary`: summarizes the Version 2.0 updates to the nonresidential prototype models.
+- `Documentation/CalBEM_Prototypes_Results`: presents the Version 2.0 simulation results for the nonresidential prototypes.
+- `Documentation/Comments/Comments_log`: records review comments and responses for the nonresidential prototypes.
+- `Documentation/Comments/scorecard_reviews`: contains reviewer Jason Glazer (GARD Analytics) comments and highlighted scorecards from the prototype reviews .
+- `Documentation/Previous_Documentation': Contains an archive of previously delivered reports and documentation.
+- `Sources`: contains the reference documents used to develop the nonresidential prototype inputs.
+- `Automation-Framework`: contains the envelope, whole-building, and zone databases, plus the data dictionary, used to generate the EnergyPlus models.

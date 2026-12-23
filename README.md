@@ -9,7 +9,7 @@ Single family and low-rise multifamily models are available for testing and revi
 
 ## Nonresidential Prototypes Status
 
-Development of nonresidential building prototypes is currently available for testing and review. The preliminary phases—building stock assessment, vintage categorization, and prototype definition—have been completed. At present, 21 nonresidential prototype models have been created, accompanied by detailed scorecards, EnergyPlus IDF files, and associated databases. 
+Version 2.0 of the CalBEM nonresidential prototypes is now available for testing and review, with 22 prototype models covering existing buildings, four Title 24 vintage bins, and new construction in all 16 California climate zones. Each prototype has an updated scorecard and EnergyPlus IDF files. Relative to the previous release, the models include climate-zone-based water heating, revised envelope U-values and SHGC, updated fan power calculation, and prototype-specific updates to geometry, HVAC, ventilation, occupancy, lighting, schedules, and process loads. High School is included as a new prototype. The accompanying documentation now includes the comments folder, comments log, updates summary, and simulation results.
 
 ## Downloads
 

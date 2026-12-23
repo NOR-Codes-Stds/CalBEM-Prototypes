@@ -1,5 +1,5 @@
 # Non-Residential
-The version one (v1.0) set of models include IDF models for Twenty One prototypes under the Non-Residential folder, including:
+The version two (v2-0) set of models include IDF models for Twenty two prototypes under the Non-Residential folder, including:
   
   - `Apartment-HighRise`
   - `Apartment-MidRise`
@@ -20,5 +20,6 @@ The version one (v1.0) set of models include IDF models for Twenty One prototype
   - `Retail-StripMall`
   - `School-K8`
   - `School-Large`
+  - `School-High`
   - `School-Relocatable`
   - `Warehouse`
